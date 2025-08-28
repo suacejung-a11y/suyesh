@@ -1,0 +1,141 @@
+/* General Body & Typography */
+body {
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2eafc 100%);
+    color: #212529;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #0d6efd;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+}
+
+.navbar-nav .nav-link.active {
+    color: #ffc107 !important;
+    font-weight: 600;
+}
+
+/* Icon Circle */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.icon-circle.bg-success {
+    background: #28a745 !important;
+    color: #fff !important;
+}
+
+.icon-circle.bg-primary {
+    background: #0d6efd !important;
+    color: #fff !important;
+}
+
+.icon-circle.bg-warning {
+    background: #ffc107 !important;
+    color: #212529 !important;
+}
+
+.icon-circle.bg-secondary {
+    background: #6610f2 !important;
+    color: #fff !important;
+}
+
+/* Card Styles */
+.card, .example-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    background: #fff;
+}
+
+.card-title i {
+    margin-right: 8px;
+}
+
+/* Highlighted Box */
+.highlight {
+    background-color: #f8f9fa;
+    border-left: 5px solid #007bff;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Custom Button */
+.custom-button,
+.btn-success,
+.btn-warning,
+.btn-primary,
+.btn-outline-primary,
+.btn-outline-success,
+.btn-outline-warning,
+.btn-outline-secondary {
+    font-weight: 500;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+
+.custom-button:hover {
+    background-color: #218838;
+    color: #fff;
+}
+
+/* Code Block */
+.code-block, pre code {
+    background: #f3f4f6;
+    border-radius: 8px;
+    padding: 1rem;
+    font-size: 1rem;
+    font-family: 'Fira Mono', 'Consolas', monospace;
+    margin-bottom: 1.5rem;
+    color: #212529;
+    overflow-x: auto;
+}
+
+/* Footer */
+footer {
+    background: #212529;
+    color: #fff;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+footer i.text-danger {
+    vertical-align: middle;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .icon-circle {
+        width: 48px;
+        height: 48px;
+        font-size: 1.5rem;
+    }
+    .card-img-top {
+        height: 
